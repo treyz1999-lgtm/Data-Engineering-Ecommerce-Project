@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "utc": "2026-12-02T19:37:40.232357+00:00",
+  "baseRevision": "5a924f001b73205a4c470ed64319ee77256ff450",
+  "layer": "static notebook extraction only; no Spark/Databricks execution",
+  "notebooks": [
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "codeCells": 10,
+      "savedOutputEntries": 0,
+      "sha256": "72802569a3dea7789f80953514b51d2515b571af35bef99bb01345ea398e2fa9"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_gold.ipynb",
+      "codeCells": 20,
+      "savedOutputEntries": 0,
+      "sha256": "f39bad0547a6ef1fbe1fa695f06fefa8cc91a46dea846310a3e78f56569c1f3b"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "codeCells": 44,
+      "savedOutputEntries": 0,
+      "sha256": "8a6995660bcd194706f6f42973fe3aa60ebba48a39e6267df61266a5d6bc44e3"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_bronze.ipynb",
+      "codeCells": 7,
+      "savedOutputEntries": 0,
+      "sha256": "749c4155a46817d5617093965e688d9542fbcdf8cb846fdc84253a48c6a49158"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_gold.ipynb",
+      "codeCells": 11,
+      "savedOutputEntries": 0,
+      "sha256": "5d7f7c3a3fc3793e9acc0c15d4cca0dcba25aa983fd099070538b6460c73f39d"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_silver.ipynb",
+      "codeCells": 9,
+      "savedOutputEntries": 0,
+      "sha256": "776760b6629bb97a78ce4b76967ef53f29a4b8098a14b825a38bbff1b35f9153"
+    },
+    {
+      "path": "setup\\setup.ipynb",
+      "codeCells": 4,
+      "savedOutputEntries": 0,
+      "sha256": "16e7abfe080fb265e17009f3cb89eb235664a29aaa8159e214515b83f84a6f6f"
+    }
+  ],
+  "configuredInputPatterns": [
+    "/Volumes/ecommerce/source_data/raw/brands/*.csv",
+    "/Volumes/ecommerce/source_data/raw/category/*.csv",
+    "/Volumes/ecommerce/source_data/raw/customers/*.csv",
+    "/Volumes/ecommerce/source_data/raw/date/*.csv",
+    "/Volumes/ecommerce/source_data/raw/order_items/landing/*.csv",
+    "/Volumes/ecommerce/source_data/raw/products/*.csv"
+  ],
+  "writeTargets": [
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "cell": 5,
+      "table": "ecommerce.bronze.brz_brands",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "cell": 8,
+      "table": "ecommerce.bronze.brz_category",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "cell": 10,
+      "table": "ecommerce.bronze.brz_products",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "cell": 12,
+      "table": "ecommerce.bronze.brz_customers",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_bronze.ipynb",
+      "cell": 14,
+      "table": "ecommerce.bronze.brz_calendar",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_gold.ipynb",
+      "cell": 11,
+      "table": "gold.gld_dim_products",
+      "method": "SQL CREATE OR REPLACE TABLE; catalog context-dependent"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_gold.ipynb",
+      "cell": 21,
+      "table": "ecommerce.gold.gld_dim_customers",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_gold.ipynb",
+      "cell": 28,
+      "table": "ecommerce.gold.gld_dim_calendar",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 12,
+      "table": "ecommerce.silver.slv_brands",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 21,
+      "table": "ecommerce.silver.slv_category",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 42,
+      "table": "ecommerce.silver.slv_products",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 53,
+      "table": "ecommerce.silver.slv_customers",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 69,
+      "table": "ecommerce.silver.slv_calendar",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_bronze.ipynb",
+      "cell": 7,
+      "table": "ecommerce.bronze.brz_order_items",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_gold.ipynb",
+      "cell": 11,
+      "table": "ecommerce.gold.gld_fact_order_items",
+      "method": "saveAsTable"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_silver.ipynb",
+      "cell": 9,
+      "table": "ecommerce.silver.slv_order_items",
+      "method": "saveAsTable"
+    }
+  ],
+  "distinctWriteTargets": [
+    "ecommerce.bronze.brz_brands",
+    "ecommerce.bronze.brz_calendar",
+    "ecommerce.bronze.brz_category",
+    "ecommerce.bronze.brz_customers",
+    "ecommerce.bronze.brz_order_items",
+    "ecommerce.bronze.brz_products",
+    "ecommerce.gold.gld_dim_calendar",
+    "ecommerce.gold.gld_dim_customers",
+    "ecommerce.gold.gld_fact_order_items",
+    "ecommerce.silver.slv_brands",
+    "ecommerce.silver.slv_calendar",
+    "ecommerce.silver.slv_category",
+    "ecommerce.silver.slv_customers",
+    "ecommerce.silver.slv_order_items",
+    "ecommerce.silver.slv_products",
+    "gold.gld_dim_products"
+  ],
+  "dedupCalls": [
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 17,
+      "keysSource": "['category_code']"
+    },
+    {
+      "path": "medallion_processing_dim\\dim_silver.ipynb",
+      "cell": 62,
+      "keysSource": "['date']"
+    },
+    {
+      "path": "medallion_processing_fact\\fact_silver.ipynb",
+      "cell": 5,
+      "keysSource": "[\"order_id\", \"item_seq\"]"
+    }
+  ],
+  "summary": {
+    "notebooks": 7,
+    "definedTargets": 16,
+    "configuredInputPatterns": 6,
+    "savedOutputEntries": 0,
+    "inputCsvFilesPresent": 0
+  },
+  "runtimeMetricsAvailable": false,
+  "requiresWorkspaceOutputs": [
+    "Input/output row counts and source file bytes",
+    "Null/duplicate removals and join unmatched/multiplied rows",
+    "Order-item monetary reconciliation and actual date range",
+    "Spark/runtime settings and actual stage/run durations",
+    "Rerun behavior or orchestration evidence if claiming it"
+  ]
+}
