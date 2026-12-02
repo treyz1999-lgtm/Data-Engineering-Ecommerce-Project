@@ -14,4 +14,4 @@ Verified source inventory: **seven notebooks, six configured CSV input patterns,
 
 `tools/collect_workspace.py` is a **prepared, syntax-checked but cloud-unexecuted** read-only helper. It can profile current tables with an existing Spark session later; it does not modify tables or rerun ETL. Count/duplicate scans can be expensive, so run only when resuming the deferred workspace task. Candidate keys are labeled candidates, and product/customer IDs are not unique fact keys. Current-table counts do not reveal original rows removed by every rule or original stage duration. It does not replace source inventory, financial/join reconciliation or run history.
 
-No source notebooks changed, no new dataset fabricated, no guided-project origin/independent architectural invention inferred, no cloud access requested now. Source evidence ready; actual cloud metrics pending by user choice. Live KB/context ingestion remains separate.
+Source notebooks remain unchanged. No dataset or runtime result was fabricated. Cloud collection remains deferred. Source evidence ready; actual cloud metrics pending by user choice. Live KB/context ingestion remains separate.
